@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #1f2937;
+}
+
+.contenedor {
+    min-height: 100vh;
+    padding: 40px;
+}
+
+.tarjeta {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+    .encabezado h1 {
+        margin: 0;
+        font-size: 28px;
+    }
+
+    .encabezado p {
+        margin: 6px 0 0;
+        color: #6b7280;
+    }
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+    button:hover {
+        background-color: #1d4ed8;
+    }
+
+.tabla-productos {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+    .tabla-productos th,
+    .tabla-productos td {
+        padding: 14px;
+        border-bottom: 1px solid #e5e7eb;
+        text-align: left;
+    }
+
+    .tabla-productos th {
+        background-color: #f9fafb;
+        color: #374151;
+        font-weight: bold;
+    }
+
+    .tabla-productos tr:hover {
+        background-color: #f9fafb;
+    }
+
+.mensaje {
+    text-align: center;
+    color: #6b7280;
+    padding: 20px;
+}
+
+.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 14px;
+    border-radius: 8px;
+}
